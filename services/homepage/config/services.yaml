@@ -58,14 +58,19 @@
               showEpisodeNumber: true
               fields: [movies, series, episodes]
               
-        - Services Status:
+        - Services and Websites:
             href: https://status.{{HOMEPAGE_VAR_BASE_DOMAIN}}
             icon: mdi-check
-            widget:
-              type: uptimekuma
-              url: http://uptime-kuma:3001
-              slug: homelab
-              fields: [up, down]
+            widgets:
+              - type: uptimekuma
+                url: http://uptime-kuma:3001
+                slug: homelab
+                fields: [up, down]
+              - type: uptimekuma
+                url: http://uptime-kuma:3001
+                slug: websites
+                fields: [up, down]
+            
     - Monitoring:
         - CPU:
             widget:
