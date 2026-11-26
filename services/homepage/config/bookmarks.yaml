@@ -27,6 +27,14 @@
         - id: shortcut-firebase
           icon: firebase.svg
           href: https://console.firebase.google.com/u/0/?pli=1
+    - Google Search Console:
+        - id: shortcut-googlesearchconsole
+          icon: google-search-console.svg
+          href: https://search.google.com/u/1/search-console
+    - Google Cloud:
+        - id: shortcut-googlecloud
+          icon: google-cloud.svg
+          href: https://console.cloud.google.com/
     - Gmail:
         - id: shortcut-gmail
           icon: gmail.svg
