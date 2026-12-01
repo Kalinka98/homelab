@@ -196,7 +196,7 @@ services:
       - media
 
   simplesubgen:
-    image: kalinkadev/simplesubgen:v1.0.1
+    image: kalinkadev/simplesubgen:v1.1.0
     container_name: simplesubgen
     restart: unless-stopped
     logging: *default-logging
